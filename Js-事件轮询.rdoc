@@ -1,4 +1,5 @@
 https://www.cnblogs.com/zhongxinWang/p/4334510.html
+https://www.jianshu.com/p/0931b6a6a714
 
 为什么JavaScript是单线程
 JavaScript语言的一大特点就是单线程，也就是说，同一个时间只能做一件事。那么，为什么JavaScript不能有多个线程呢？
